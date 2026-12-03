@@ -19,7 +19,7 @@ Python & Data Science réalisés sur Google Colab.
 | [TD04](td04_enonce.ipynb) | Fonctions, modules et NumPy | :white_check_mark: |
 | [TD05](td05_enonce.ipynb) | Matplotlib, dictionnaires et Pandas | :white_check_mark: |
 | [TD06](td06_enonce.ipynb) | Logique, Flux de Contrôle, Filtrage et Boucles | :white_check_mark: |
-| [TD07](td07_enonce.ipynb) | Étude de cas et mini-projet | :white_check_mark: |
+| [TD07](td07_enonce.ipynb) | Étude de cas et mini-projet 1 | :white_check_mark: |
 | [TD08](td08_enonce.ipynb) | Pandas: Agrégation et Transformation Type D’affichage | :white_check_mark: |
 ## Crédits
 
